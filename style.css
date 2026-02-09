@@ -1,0 +1,11 @@
+@media (min-width: 768px) {
+  .grid_2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+  }
+}
+img {
+  width: auto;
+  height: auto;
+}
